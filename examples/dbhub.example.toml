@@ -1,0 +1,15 @@
+# Copy to dbhub.toml and replace the placeholders with your PostgreSQL settings.
+[[sources]]
+id = "app_db"
+description = "Application PostgreSQL database"
+dsn = "postgres://<username>:<password>@<host>:<port>/<database>"
+
+[[tools]]
+name = "search_objects"
+source = "app_db"
+
+[[tools]]
+name = "execute_sql"
+source = "app_db"
+readonly = true
+max_rows = 100

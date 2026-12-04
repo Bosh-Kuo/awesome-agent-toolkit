@@ -1,6 +1,11 @@
-[mcp_servers.context7]
+[mcp_servers.context7-oauth]
 url = "https://mcp.context7.com/mcp/oauth"
 
 [mcp_servers.chrome-devtools]
 command = "npx"
 args = ["-y", "chrome-devtools-mcp@latest"]
+
+[mcp_servers.dbhub]
+command = "npx"
+args = ["-y", "@bytebase/dbhub@2.1.0", "--transport", "stdio", "--config", "./dbhub.toml"]
+startup_timeout_sec = 120

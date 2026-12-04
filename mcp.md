@@ -26,4 +26,5 @@ See the [Chrome and Node.js requirements](https://github.com/ChromeDevTools/chro
 | --- | --- | --- | --- |
 | DBHub | Discovers schemas and executes SQL across supported databases. Pairs with the [DBHub skill](skills.md#backend-and-databases). | `npx add-mcp "npx -y @bytebase/dbhub@latest --transport stdio --demo" --name dbhub` | [@bytebase](https://github.com/bytebase/dbhub) |
 
-- **DBHub** starts with its bundled SQLite demo. To connect your own database, replace `--demo` with `--config /absolute/path/to/dbhub.toml` and keep database credentials out of version control. See the [DBHub TOML guide](https://dbhub.ai/config/toml).
+- The install command starts DBHub with its bundled SQLite demo. The [DBHub project example](examples/README.md#configure-dbhub-for-postgresql) includes the skill, both agents' MCP settings, and a PostgreSQL TOML template for defining connections and tools.
+- To connect your own database, load your TOML file with `--config /absolute/path/to/dbhub.toml` in place of `--demo`. Define your connection under `[[sources]]` and tool settings under `[[tools]]`. Keep database credentials out of version control. See the [DBHub TOML guide](https://dbhub.ai/config/toml).

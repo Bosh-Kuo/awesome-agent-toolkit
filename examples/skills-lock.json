@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "skills": {
+    "dbhub": {
+      "source": "bytebase/dbhub",
+      "commit": "5128cf871c19b105edfea51b4814f47dce188cce",
+      "sourceType": "github",
+      "skillPath": "skills/dbhub/SKILL.md",
+      "computedHash": "898c34bd008c3f770ae030914b30264914096788378bfa5ffe8c32061a8b6f56"
+    }
+  }
+}
